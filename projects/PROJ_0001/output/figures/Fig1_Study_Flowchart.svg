@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="286.2pt" height="249.171145pt" viewBox="0 0 286.2 249.171145" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-06T16:27:42.662237</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.7.5, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 249.171145 
+L 286.2 249.171145 
+L 286.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 85.996289 56.340727 
+L 200.203711 56.340727 
+Q 203.953711 56.340727 203.953711 52.590727 
+L 203.953711 37.619086 
+Q 203.953711 33.869086 200.203711 33.869086 
+L 85.996289 33.869086 
+Q 82.246289 33.869086 82.246289 37.619086 
+L 82.246289 52.590727 
+Q 82.246289 56.340727 85.996289 56.340727 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 700 7.5px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(85.996289 42.980414)">NHANES 2017-2018 participants</text>
+    <text style="font: 700 7.5px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(124.655273 51.012211)">(n = 9,804)</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 101.471875 91.202531 
+L 184.728125 91.202531 
+Q 186.828125 91.202531 186.828125 89.102531 
+L 186.828125 67.536844 
+Q 186.828125 65.436844 184.728125 65.436844 
+L 101.471875 65.436844 
+Q 99.371875 65.436844 99.371875 67.536844 
+L 99.371875 89.102531 
+Q 99.371875 91.202531 101.471875 91.202531 
+z
+" style="fill: #f5f5f5; opacity: 0.8; stroke: #dddddd; stroke-linejoin: miter"/>
+    </g>
+    <text style="fill: #666666; font: 7px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(112.652734 72.632625)">Excluded (n = 550):</text>
+    <text style="fill: #666666; font: 7px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(117.515547 80.143406)">- Age &lt; 18 years</text>
+    <text style="fill: #666666; font: 7px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(101.471875 87.62925)">- Missing examination data</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_4">
+     <path d="M 81.423633 116.170223 
+L 204.776367 116.170223 
+Q 208.526367 116.170223 208.526367 112.420223 
+L 208.526367 97.539989 
+Q 208.526367 93.789989 204.776367 93.789989 
+L 81.423633 93.789989 
+Q 77.673633 93.789989 77.673633 97.539989 
+L 77.673633 112.420223 
+Q 77.673633 116.170223 81.423633 116.170223 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 700 7.5px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(81.423633 102.809911)">Participants with examination data</text>
+    <text style="font: 700 7.5px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(124.655273 110.841708)">(n = 9,254)</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_5">
+     <path d="M 92.908906 145.104741 
+L 193.291094 145.104741 
+Q 195.391094 145.104741 195.391094 143.004741 
+L 195.391094 128.949834 
+Q 195.391094 126.849834 193.291094 126.849834 
+L 92.908906 126.849834 
+Q 90.808906 126.849834 90.808906 128.949834 
+L 90.808906 143.004741 
+Q 90.808906 145.104741 92.908906 145.104741 
+z
+" style="fill: #f5f5f5; opacity: 0.8; stroke: #dddddd; stroke-linejoin: miter"/>
+    </g>
+    <text style="fill: #666666; font: 7px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(112.652734 134.045616)">Excluded (n = 357):</text>
+    <text style="fill: #666666; font: 7px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(92.908906 141.531459)">- Missing diabetes questionnaire</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_6">
+     <path d="M 88.09043 173.827823 
+L 198.10957 173.827823 
+Q 201.85957 173.827823 201.85957 170.077823 
+L 201.85957 155.197589 
+Q 201.85957 151.447589 198.10957 151.447589 
+L 88.09043 151.447589 
+Q 84.34043 151.447589 84.34043 155.197589 
+L 84.34043 170.077823 
+Q 84.34043 173.827823 88.09043 173.827823 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 700 7.5px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(88.09043 160.467511)">Participants with diabetes data</text>
+    <text style="font: 700 7.5px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(124.655273 168.499308)">(n = 8,897)</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_7">
+     <path d="M 78.478516 202.813528 
+L 207.721484 202.813528 
+Q 209.821484 202.813528 209.821484 200.713528 
+L 209.821484 186.556247 
+Q 209.821484 184.456247 207.721484 184.456247 
+L 78.478516 184.456247 
+Q 76.378516 184.456247 76.378516 186.556247 
+L 76.378516 200.713528 
+Q 76.378516 202.813528 78.478516 202.813528 
+z
+" style="fill: #f5f5f5; opacity: 0.8; stroke: #dddddd; stroke-linejoin: miter"/>
+    </g>
+    <text style="fill: #666666; font: 7px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(116.545391 191.652028)">Excluded (n = 4):</text>
+    <text style="fill: #666666; font: 7px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(78.478516 199.240247)">- Uncertain diabetes status ("Don't know")</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_8">
+     <path d="M 105.379687 229.317042 
+L 180.820312 229.317042 
+Q 184.570312 229.317042 184.570312 225.567042 
+L 184.570312 210.489933 
+Q 184.570312 206.739933 180.820312 206.739933 
+L 105.379687 206.739933 
+Q 101.629687 206.739933 101.629687 210.489933 
+L 101.629687 225.567042 
+Q 101.629687 229.317042 105.379687 229.317042 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 700 7.5px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(105.379687 215.858292)">Final analytic sample</text>
+    <text style="font: 700 7.5px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(124.655273 223.988527)">(n = 8,893)</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 143.1 68.125549 
+Q 143.1 76.101737 143.1 82.736284 
+" style="fill: none; stroke: #808080; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 144.7 79.536284 
+L 143.1 82.736284 
+L 141.5 79.536284 
+" style="fill: none; stroke: #808080; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 143.1 99.169784 
+Q 143.1 108.255164 143.1 115.998903 
+" style="fill: none; stroke: #808080; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 144.7 112.798903 
+L 143.1 115.998903 
+L 141.5 112.798903 
+" style="fill: none; stroke: #808080; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 143.1 130.216184 
+Q 143.1 139.301564 143.1 147.045303 
+" style="fill: none; stroke: #808080; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 144.7 143.845303 
+L 143.1 147.045303 
+L 141.5 143.845303 
+" style="fill: none; stroke: #808080; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 143.1 177.002888 
+Q 143.1 177.002888 143.1 177.002888 
+" style="fill: none; stroke: #808080; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 143.1 206.052581 
+Q 143.1 205.831116 143.1 206.951293 
+" style="fill: none; stroke: #808080; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 141.5 210.151293 
+L 143.1 206.951293 
+L 144.7 210.151293 
+" style="fill: none; stroke: #808080; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <g id="patch_14">
+     <path d="M 89.019727 247.821145 
+L 197.180273 247.821145 
+Q 199.430273 247.821145 199.430273 245.571145 
+L 199.430273 230.40263 
+Q 199.430273 228.15263 197.180273 228.15263 
+L 89.019727 228.15263 
+Q 86.769727 228.15263 86.769727 230.40263 
+L 86.769727 245.571145 
+Q 86.769727 247.821145 89.019727 247.821145 
+z
+" style="fill: #f0f0ff; stroke: #2166ac; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 700 7.5px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(95.060156 235.862395)">Diabetes: n = 1,077 (12.1%)</text>
+    <text style="font: 700 7.5px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(89.019727 243.99263)">No Diabetes: n = 7,816 (87.9%)</text>
+   </g>
+   <g id="text_9">
+    <text style="font: 700 10px 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: middle" x="143.1" y="10.879688" transform="rotate(-0 143.1 10.879688)">Figure 1 | Study Participant Selection Flowchart</text>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,11 @@
+measure_name,location_name,sex_name,age_name,cause_name,rei_name,metric_name,year,val,upper,lower
+Prevalence,Global,Both,All ages,Diabetes mellitus,,Rate,2021,0.083,0.089,0.077
+Prevalence,China,Both,All ages,Diabetes mellitus,,Rate,2021,0.109,0.118,0.1
+Prevalence,United States,Both,All ages,Diabetes mellitus,,Rate,2021,0.115,0.124,0.106
+Prevalence,United Kingdom,Both,All ages,Diabetes mellitus,,Rate,2021,0.072,0.078,0.066
+Prevalence,East Asia,Both,All ages,Diabetes mellitus,,Rate,2021,0.102,0.11,0.094
+Prevalence,Global,Both,All ages,Hypertensive heart disease,,Rate,2021,0.062,0.068,0.056
+DALYs,Global,Both,All ages,Diabetes mellitus,,Rate,2019,680.0,740.0,620.0
+DALYs,China,Both,All ages,Diabetes mellitus,,Rate,2019,790.0,850.0,730.0
+DALYs,Global,Both,All ages,Diabetes mellitus,,Rate,2021,720.0,780.0,660.0
+DALYs,China,Both,All ages,Diabetes mellitus,,Rate,2021,810.0,870.0,750.0

@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang='zh-CN'><head><meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>数据分析报告 - charls_cleaned</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+line-height:1.6;color:#333;max-width:1000px;margin:0 auto;padding:2rem;background:#f5f7fa}
+h1{color:#1a237e;border-bottom:2px solid #1a237e;padding-bottom:0.5rem}
+h2{color:#283593;margin-top:2rem}
+h3{color:#3949ab}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:white;
+border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,0.1)}
+th,td{padding:0.6rem;text-align:left;border-bottom:1px solid #eee;font-size:0.9rem}
+th{background:#f8f9fa;font-weight:600;color:#1a237e}
+tr:hover{background:#f5f5f5}
+img{max-width:100%;height:auto;margin:1rem 0;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
+pre{background:#f8f9fa;padding:1rem;border-radius:8px;overflow-x:auto;font-size:0.85rem}
+code{font-family:'Fira Code','Consolas',monospace}
+.card{background:white;padding:1.5rem;border-radius:8px;margin:1rem 0;
+box-shadow:0 1px 3px rgba(0,0,0,0.1)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem}
+.metric{text-align:center;padding:1rem;background:#f8f9fa;border-radius:8px}
+.metric .value{font-size:1.5rem;font-weight:700;color:#1a237e}
+.metric .label{font-size:0.8rem;color:#666}
+.caption{font-size:0.85rem;color:#666;text-align:center;margin-top:0.5rem}
+.footer{text-align:center;color:#999;font-size:0.8rem;margin-top:3rem;padding-top:1rem;
+border-top:1px solid #ddd}
+@media(max-width:600px){body{padding:1rem}}
+</style></head><body>
+<h1>数据分析报告 - charls_cleaned</h1>
+<p style='color:#666;'>生成时间: 2026-05-06 20:10</p>
+<div class='card'><p>数据集: charls_cleaned.parquet<br>样本量: 500 行, 16 列<br>分析时间: 2026-05-06 20:10</p></div>
+<div class='card'><h2>描述性统计汇总</h2><table><thead><tr><th>variable</th><th>type</th><th>n</th><th>missing</th><th>missing_pct</th><th>mean</th><th>sd</th><th>min</th><th>q25</th><th>median</th><th>q75</th><th>max</th></tr></thead><tbody><tr><td>gender</td><td>numeric</td><td>480</td><td>20</td><td>4.0000</td><td>1.5500</td><td>0.5000</td><td>1.0000</td><td>1.0000</td><td>2.0000</td><td>2.0000</td><td>2.0000</td></tr><tr><td>education</td><td>numeric</td><td>468</td><td>32</td><td>6.4000</td><td>5.9300</td><td>3.2100</td><td>1.0000</td><td>3.0000</td><td>6.0000</td><td>9.0000</td><td>11.0000</td></tr><tr><td>height</td><td>numeric</td><td>473</td><td>27</td><td>5.4000</td><td>162.7600</td><td>9.0800</td><td>139.2900</td><td>156.5600</td><td>163.0900</td><td>168.3500</td><td>191.2900</td></tr><tr><td>weight</td><td>numeric</td><td>477</td><td>23</td><td>4.6000</td><td>64.0400</td><td>12.4700</td><td>27.8500</td><td>56.0300</td><td>64.4300</td><td>71.9100</td><td>102.1300</td></tr><tr><td>bmi</td><td>numeric</td><td>482</td><td>18</td><td>3.6000</td><td>23.7600</td><td>3.9000</td><td>11.0400</td><td>21.1900</td><td>23.7500</td><td>26.2000</td><td>33.9900</td></tr><tr><td>waist_circumference</td><td>numeric</td><td>467</td><td>33</td><td>6.6000</td><td>85.4200</td><td>11.9300</td><td>53.2100</td><td>77.4300</td><td>85.1700</td><td>93.7900</td><td>119.6100</td></tr><tr><td>systolic_bp</td><td>numeric</td><td>475</td><td>25</td><td>5.0000</td><td>129.8500</td><td>21.2400</td><td>72.0100</td><td>115.9800</td><td>129.7300</td><td>142.8600</td><td>210.4700</td></tr><tr><td>diastolic_bp</td><td>numeric</td><td>476</td><td>24</td><td>4.8000</td><td>77.1100</td><td>12.4500</td><td>29.7900</td><td>69.3000</td><td>77.5400</td><td>85.4300</td><td>113.0000</td></tr><tr><td>smoking_status</td><td>numeric</td><td>474</td><td>26</td><td>5.2000</td><td>2.2600</td><td>0.8800</td><td>1.0000</td><td>1.0000</td><td>3.0000</td><td>3.0000</td><td>3.0000</td></tr><tr><td>alcohol_status</td><td>numeric</td><td>479</td><td>21</td><td>4.2000</td><td>2.5400</td><td>1.3400</td><td>1.0000</td><td>1.0000</td><td>2.0000</td><td>4.0000</td><td>5.0000</td></tr><tr><td>diabetes</td><td>numeric</td><td>469</td><td>31</td><td>6.2000</td><td>0.1000</td><td>0.3000</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>1.0000</td></tr><tr><td>heart_attack</td><td>numeric</td><td>470</td><td>30</td><td>6.0000</td><td>0.0900</td><td>0.2900</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>1.0000</td></tr><tr><td>stroke</td><td>numeric</td><td>476</td><td>24</td><td>4.8000</td><td>0.0500</td><td>0.2200</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>1.0000</td></tr><tr><td>total_cholesterol</td><td>numeric</td><td>482</td><td>18</td><td>3.6000</td><td>194.5600</td><td>41.9000</td><td>58.6400</td><td>165.2900</td><td>194.5500</td><td>221.5000</td><td>318.0200</td></tr><tr><td>hdl_cholesterol</td><td>numeric</td><td>481</td><td>19</td><td>3.8000</td><td>51.0700</td><td>15.5200</td><td>5.4100</td><td>40.6700</td><td>51.2000</td><td>61.4400</td><td>100.8300</td></tr><tr><td>glucose</td><td>numeric</td><td>475</td><td>25</td><td>5.0000</td><td>103.4000</td><td>30.4900</td><td>-16.6200</td><td>83.0700</td><td>104.5000</td><td>123.9100</td><td>180.9400</td></tr></tbody></table></div>
+<div class='card'><h2>数据集概览</h2><div class='metrics'><div class='metric'><div class='value'>500</div><div class='label'>样本量</div></div><div class='metric'><div class='value'>16</div><div class='label'>变量数</div></div><div class='metric'><div class='value'>5.0%</div><div class='label'>缺失率</div></div><div class='metric'><div class='value'>16</div><div class='label'>数值变量</div></div><div class='metric'><div class='value'>0</div><div class='label'>分类变量</div></div></div></div>
+<div class='footer'>Generated by UK Biobank / NHANES Data Mining Platform</div>
+</body></html>

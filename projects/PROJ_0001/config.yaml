@@ -1,0 +1,69 @@
+analysis:
+  descriptive:
+    by_groups: null
+    include_missing: true
+  ml:
+    cv_folds: 5
+    models:
+    - logistic_regression
+    - random_forest
+    - xgboost
+    random_state: 42
+    test_size: 0.2
+  survival:
+    event_col: null
+    time_col: null
+database:
+  engine: sqlite
+  path: projects\PROJ_0001\processed\ukb_nhanes.db
+logging:
+  format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+  level: INFO
+nhanes:
+  cache_dir: projects\PROJ_0001\raw\.cache\nhanes
+  cdc_base_url: https://wwwn.cdc.gov/Nchs
+  components:
+  - DEMO
+  - DIQ
+  - BPQ
+  - BMX
+  - LAB
+  - MCQ
+  - SMQ
+  - ALQ
+  cycles:
+  - 2017-2018
+  - 2015-2016
+  - 2013-2014
+  data_dir: projects\PROJ_0001\raw\nhanes
+processing:
+  cleaning:
+    drop_duplicates: true
+    handle_missing: true
+    missing_threshold: 0.5
+    outlier_method: iqr
+    outlier_threshold: 3.0
+  feature_engineering:
+    create_interactions: false
+    create_polynomials: false
+    scaling: standard
+  imputation:
+    categorical_strategy: mode
+    method: simple
+    numerical_strategy: median
+project:
+  data_dir: projects\PROJ_0001\processed
+  name: ukb-nhanes-platform
+  output_dir: projects\PROJ_0001\output
+  project_id: PROJ_0001
+  projects_dir: ./projects
+  temp_dir: projects\PROJ_0001\processed\.tmp
+r:
+  docker_image: rocker/r-ver:4.3
+  r_home: null
+  use_docker: false
+ukb:
+  app_id: null
+  coding_dir: projects\PROJ_0001\raw\dictionary\ukb
+  data_dir: projects\PROJ_0001\raw\ukb
+  format: csv

@@ -1,0 +1,92 @@
+# UK Biobank / NHANES 数据挖掘平台配置
+
+project:
+  name: ukb-nhanes-platform
+  project_id: ""           # 留空则自动分配 PROJ_0001, PROJ_0002...
+  projects_dir: ./projects  # 项目文件夹根目录
+  data_dir: ./data
+  output_dir: ./output
+  temp_dir: ./data/temp
+
+database:
+  engine: sqlite  # sqlite | postgresql
+  path: ./data/ukb_nhanes.db
+
+nhanes:
+  cdc_base_url: https://wwwn.cdc.gov/Nchs
+  cycles:
+    - "2017-2018"
+    - "2015-2016"
+    - "2013-2014"
+  data_dir: ./data/raw/nhanes
+  cache_dir: ./data/cache/nhanes
+  # 需要下载的组件（默认为全部）
+  components:
+    - DEMO    # 人口学
+    - DIQ     # 糖尿病
+    - BPQ     # 血压
+    - BMX     # 身体测量
+    - LAB     # 实验室
+    - MCQ     # 医疗条件
+    - SMQ     # 吸烟
+    - ALQ     # 饮酒
+
+ukb:
+  data_dir: ./data/raw/ukb
+  coding_dir: ./data/dictionary/ukb
+  # UKB 数据文件格式
+  format: csv  # csv | tab | bgen
+  # UKB 应用 ID
+  app_id: null
+
+gbd:
+  data_dir: ./data/raw/gbd
+
+charls:
+  data_dir: ./data/raw/charls
+  # CHARLS 数据波次
+  waves:
+    - "2011"
+    - "2013"
+    - "2015"
+    - "2018"
+  # CHARLS 数据文件格式
+  format: dta  # dta (Stata)
+
+processing:
+  cleaning:
+    drop_duplicates: true
+    handle_missing: true
+    missing_threshold: 0.5  # 缺失超过 50% 的列自动删除
+    outlier_method: iqr     # iqr | zscore | none
+    outlier_threshold: 3.0
+  imputation:
+    method: simple  # simple | mice | none
+    categorical_strategy: mode
+    numerical_strategy: median
+  feature_engineering:
+    scaling: standard  # standard | minmax | robust | none
+
+analysis:
+  descriptive:
+    by_groups: null
+    include_missing: true
+  survival:
+    time_col: null
+    event_col: null
+  ml:
+    test_size: 0.2
+    random_state: 42
+    cv_folds: 5
+    models:
+      - logistic_regression
+      - random_forest
+
+r:
+  r_home: null  # 自动检测
+  use_docker: false
+  docker_image: rocker/r-ver:4.3
+
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

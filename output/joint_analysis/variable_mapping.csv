@@ -1,0 +1,21 @@
+unified_name,nhanes,ukb,charls,type,description
+age,ridageyr,age,age,continuous,年龄
+gender,riagendr,sex,ba002,categorical,"性别 (1=男, 2=女)"
+race,ridreth3,race,,categorical,种族
+education,dmdhedz,education,ba001,categorical,教育水平
+income,indfminc,income,,categorical,家庭收入
+bmi,bmxbmi,bmi,da004,continuous,身体质量指数
+height,bmxht,height,da002,continuous,身高 (cm)
+weight,bmxwt,weight,da003,continuous,体重 (kg)
+waist_circumference,bmxwaist,waist_circ,da006,continuous,腰围 (cm)
+systolic_bp,bpxsy1,systolic_bp,da034,continuous,收缩压 (mmHg)
+diastolic_bp,bpxdi1,diastolic_bp,da035,continuous,舒张压 (mmHg)
+smoking_status,smq020,smoking_status,da051,categorical,吸烟状态
+alcohol_status,alq101,alcohol_status,da029,categorical,饮酒状态
+diabetes,diq010,diabetes,da008_1,categorical,糖尿病诊断
+heart_attack,mcq160e,heart_attack,da010_1,categorical,心脏病史
+stroke,mcq160f,stroke,da011_1,categorical,中风史
+total_cholesterol,lbxtc,cholesterol,bl_chol,continuous,总胆固醇 (mg/dL)
+hdl_cholesterol,lbxhdl,hdl_cholesterol,bl_hdl,continuous,HDL 胆固醇 (mg/dL)
+glucose,lbxglu,glucose,bl_glu,continuous,空腹血糖 (mg/dL)
+hypertension,hypertension,hypertension,mh_htn,categorical,高血压诊断
